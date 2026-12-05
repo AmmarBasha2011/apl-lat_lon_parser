@@ -1,0 +1,20 @@
+{
+  "name": "lat_lon_parser",
+  "package": "lat_lon_parser",
+  "version": "1.0.0",
+  "title": "مكتبة lat_lon_parser — مكتبة lat_lon_parser للغة APL للغة APL",
+  "description": "مكتبة lat_lon_parser للغة APL. كلمات عربية للغة APL تلف حزمة lat_lon_parser.",
+  "entry": "lat_lon_parser_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lat_lon_parser"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lat_lon_parser"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lat_lon_parser"
+}
