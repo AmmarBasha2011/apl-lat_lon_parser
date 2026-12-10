@@ -3,7 +3,7 @@
  "package": "lat_lon_parser",
  "version": "1.0.0",
  "title": "مكتبة lat_lon_parser للغة APL",
- "description": "مكتبة lat_lon_parser للغة APL. كلمات عربية للغة APL تلف حزمة lat_lon_parser.",
+ "description": "تحليل نصوص خطوط الطول والعرض بأسماء عربية: التحويل إلى درجات ودقائق وثوان.",
  "entry": "lat_lon_parser_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
