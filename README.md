@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة lat_lon_parser للغة APL
 
 مكتبة lat_lon_parser للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `lat_lon_parser`.
